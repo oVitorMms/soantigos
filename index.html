@@ -68,7 +68,7 @@ nav a:hover{color:var(--ambar-escuro)}
 /* ===== Hero ===== */
 .hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:120px 0 80px;overflow:hidden;background:var(--escuro)}
 .hero-bg{position:absolute;inset:0;background:center/cover no-repeat;
-  background-image:url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1800&q=70");
+  background-image:url(assets/carroLaranja.jpg); background-position: 50% center;
   animation:kenburns 26s ease-in-out infinite alternate}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;
   background:linear-gradient(90deg,rgba(28,28,30,.82),rgba(28,28,30,.35))}
@@ -86,12 +86,13 @@ nav a:hover{color:var(--ambar-escuro)}
 .g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
 .item{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:28px 24px;transition:transform .3s,box-shadow .3s}
 .item:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,41,55,.08)}
-.item svg{width:52px;height:52px;margin-bottom:16px;fill:none;stroke:var(--ambar-escuro);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item svg{width:52px;height:52px;margin-bottom:16px;fill:none;stroke:rgb(0, 0, 0);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
 .item p{font-size:.97rem}
 .item:hover .eng{animation:gira 3s linear infinite;transform-origin:center;transform-box:fill-box}
 .item:hover .chapa{animation:brilho .9s ease-in-out infinite alternate}
 .item:hover .escudo{animation:pulsa .8s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}
 .item:hover .caminhao{animation:dirige .5s ease-in-out infinite alternate}
+.iconeWhats{color: blue;}
 @keyframes gira{to{transform:rotate(360deg)}}
 @keyframes brilho{to{stroke:var(--ambar)}}
 @keyframes pulsa{to{transform:scale(1.1)}}
@@ -236,7 +237,7 @@ footer .logo b{color:var(--ambar)}
     <div class="foto rev">
       <!-- Foto do Unsplash: troque pela foto real da sua loja quando tiver -->
       <img loading="lazy" alt="Carros clássicos em oficina de coleção"
-        src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1000&q=70">
+        src="assets/carroVermelho.jpg">
     </div>
     <div class="rev">
       <h2>Paixão por preservar a história do automóvel brasileiro</h2>
